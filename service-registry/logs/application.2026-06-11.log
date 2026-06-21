@@ -1,0 +1,169 @@
+2026-06-11 18:43:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 161227644ms
+2026-06-11 18:44:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 11ms
+2026-06-11 18:45:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 5ms
+2026-06-11 18:46:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 18:47:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 6ms
+2026-06-11 18:48:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 2ms
+2026-06-11 18:49:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 11ms
+2026-06-11 18:50:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 15ms
+2026-06-11 18:51:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 18:52:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 11ms
+2026-06-11 18:53:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 5ms
+2026-06-11 18:54:00 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] INFO  com.netflix.eureka.registry.PeerAwareInstanceRegistryImpl - Current renewal threshold is : 13
+2026-06-11 18:54:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 18:55:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 8ms
+2026-06-11 18:56:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 12ms
+2026-06-11 18:56:09 [http-nio-8761-exec-16] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance BOOKING-SERVICE/Gayatri:booking-service:8085 with status DOWN (replication=false)
+2026-06-11 18:56:09 [http-nio-8761-exec-9] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance BOOKING-SERVICE/Gayatri:booking-service:8085 with status DOWN (replication=true)
+2026-06-11 18:57:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 11ms
+2026-06-11 18:57:22 [http-nio-8761-exec-15] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance BOOKING-SERVICE/Gayatri:booking-service:8085 with status UP (replication=false)
+2026-06-11 18:57:22 [http-nio-8761-exec-8] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance BOOKING-SERVICE/Gayatri:booking-service:8085 with status UP (replication=true)
+2026-06-11 18:58:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 18:59:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 19:00:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 10ms
+2026-06-11 19:01:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 19:02:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 19:03:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 19:04:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 19:05:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 7ms
+2026-06-11 19:06:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 6ms
+2026-06-11 19:07:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 2ms
+2026-06-11 19:08:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 1ms
+2026-06-11 19:09:00 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] INFO  com.netflix.eureka.registry.PeerAwareInstanceRegistryImpl - Current renewal threshold is : 13
+2026-06-11 19:09:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 19:10:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 8ms
+2026-06-11 19:11:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 19:12:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 8ms
+2026-06-11 19:13:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 8ms
+2026-06-11 19:14:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 4ms
+2026-06-11 19:15:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 12ms
+2026-06-11 19:16:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 10ms
+2026-06-11 19:17:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 7ms
+2026-06-11 19:18:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 19:19:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 6ms
+2026-06-11 19:20:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 2ms
+2026-06-11 19:21:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 3ms
+2026-06-11 19:22:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 7ms
+2026-06-11 19:23:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 1ms
+2026-06-11 19:24:00 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] INFO  com.netflix.eureka.registry.PeerAwareInstanceRegistryImpl - Current renewal threshold is : 13
+2026-06-11 19:24:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 19:25:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 19:26:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 14ms
+2026-06-11 19:27:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 19:28:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 14ms
+2026-06-11 19:29:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 15ms
+2026-06-11 19:30:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 1ms
+2026-06-11 19:31:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 19:32:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 26ms
+2026-06-11 19:33:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 4ms
+2026-06-11 19:34:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 29ms
+2026-06-11 19:35:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 15ms
+2026-06-11 19:36:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 14ms
+2026-06-11 19:37:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 19:38:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 16ms
+2026-06-11 19:39:00 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] INFO  com.netflix.eureka.registry.PeerAwareInstanceRegistryImpl - Current renewal threshold is : 13
+2026-06-11 19:39:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 14ms
+2026-06-11 19:40:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 19:41:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 1ms
+2026-06-11 19:42:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 13ms
+2026-06-11 19:43:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 1ms
+2026-06-11 19:44:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 19:45:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 14ms
+2026-06-11 19:46:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 1ms
+2026-06-11 19:47:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 15ms
+2026-06-11 19:48:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 19:49:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 1ms
+2026-06-11 19:50:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 15ms
+2026-06-11 19:51:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 2ms
+2026-06-11 19:52:06 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 16ms
+2026-06-11 20:03:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 606975ms
+2026-06-11 20:04:07 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] INFO  com.netflix.eureka.registry.PeerAwareInstanceRegistryImpl - Current renewal threshold is : 13
+2026-06-11 20:04:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 6ms
+2026-06-11 20:05:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 7ms
+2026-06-11 20:06:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 3ms
+2026-06-11 20:07:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 20:08:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 20:09:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 2ms
+2026-06-11 20:10:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 1ms
+2026-06-11 20:11:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 2ms
+2026-06-11 20:12:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 10ms
+2026-06-11 20:13:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 7ms
+2026-06-11 20:14:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 3ms
+2026-06-11 20:15:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 8ms
+2026-06-11 20:16:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 15ms
+2026-06-11 20:17:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 2ms
+2026-06-11 20:18:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 12ms
+2026-06-11 20:19:07 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] INFO  com.netflix.eureka.registry.PeerAwareInstanceRegistryImpl - Current renewal threshold is : 13
+2026-06-11 20:19:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 2ms
+2026-06-11 20:20:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 12ms
+2026-06-11 20:21:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 1ms
+2026-06-11 20:22:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 31ms
+2026-06-11 20:23:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 2ms
+2026-06-11 20:24:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 20:25:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 2ms
+2026-06-11 20:26:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 5ms
+2026-06-11 20:27:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 8ms
+2026-06-11 20:28:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 13ms
+2026-06-11 20:29:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 5ms
+2026-06-11 20:30:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 2ms
+2026-06-11 20:31:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 3ms
+2026-06-11 20:32:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 4ms
+2026-06-11 20:33:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 20:34:07 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] INFO  com.netflix.eureka.registry.PeerAwareInstanceRegistryImpl - Current renewal threshold is : 13
+2026-06-11 20:34:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 15ms
+2026-06-11 20:34:19 [http-nio-8761-exec-8] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance NOTIFICATION-SERVICE/Gayatri:notification-service:8086 with status DOWN (replication=false)
+2026-06-11 20:34:19 [http-nio-8761-exec-17] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance NOTIFICATION-SERVICE/Gayatri:notification-service:8086 with status DOWN (replication=true)
+2026-06-11 20:34:35 [http-nio-8761-exec-16] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance NOTIFICATION-SERVICE/Gayatri:notification-service:8086 with status UP (replication=false)
+2026-06-11 20:34:36 [http-nio-8761-exec-17] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance NOTIFICATION-SERVICE/Gayatri:notification-service:8086 with status UP (replication=true)
+2026-06-11 20:34:44 [http-nio-8761-exec-20] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance NOTIFICATION-SERVICE/Gayatri:notification-service:8086 with status DOWN (replication=false)
+2026-06-11 20:34:44 [http-nio-8761-exec-12] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance NOTIFICATION-SERVICE/Gayatri:notification-service:8086 with status DOWN (replication=true)
+2026-06-11 20:35:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 20:36:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 2ms
+2026-06-11 20:37:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 12ms
+2026-06-11 20:37:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Evicting 1 items (expired=1, evictionLimit=2)
+2026-06-11 20:37:13 [Eureka-EvictionTimer] WARN  com.netflix.eureka.registry.AbstractInstanceRegistry - DS: Registry: expired lease for NOTIFICATION-SERVICE/Gayatri:notification-service:8086
+2026-06-11 20:37:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Cancelled instance NOTIFICATION-SERVICE/Gayatri:notification-service:8086 (replication=false)
+2026-06-11 20:38:07 [http-nio-8761-exec-15] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 with status UP (replication=false)
+2026-06-11 20:38:07 [http-nio-8761-exec-9] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 with status UP (replication=true)
+2026-06-11 20:38:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 1ms
+2026-06-11 20:38:56 [http-nio-8761-exec-9] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 with status DOWN (replication=false)
+2026-06-11 20:38:56 [http-nio-8761-exec-20] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 with status DOWN (replication=false)
+2026-06-11 20:38:56 [http-nio-8761-exec-8] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Cancelled instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 (replication=false)
+2026-06-11 20:38:57 [http-nio-8761-exec-22] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 with status DOWN (replication=true)
+2026-06-11 20:38:57 [http-nio-8761-exec-22] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Cancelled instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 (replication=true)
+2026-06-11 20:39:07 [http-nio-8761-exec-9] WARN  com.netflix.eureka.registry.AbstractInstanceRegistry - DS: Registry: lease doesn't exist, registering resource: PAYMENT-SERVICE - Gayatri:PAYMENT-SERVICE:8086
+2026-06-11 20:39:07 [http-nio-8761-exec-9] WARN  com.netflix.eureka.resources.InstanceResource - Not Found (Renew): PAYMENT-SERVICE - Gayatri:PAYMENT-SERVICE:8086
+2026-06-11 20:39:07 [http-nio-8761-exec-8] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 with status UP (replication=false)
+2026-06-11 20:39:07 [http-nio-8761-exec-12] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 with status UP (replication=true)
+2026-06-11 20:39:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 6ms
+2026-06-11 20:39:15 [http-nio-8761-exec-11] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 with status DOWN (replication=false)
+2026-06-11 20:39:15 [http-nio-8761-exec-20] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 with status DOWN (replication=false)
+2026-06-11 20:39:15 [http-nio-8761-exec-9] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Cancelled instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 (replication=false)
+2026-06-11 20:39:15 [http-nio-8761-exec-8] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 with status DOWN (replication=true)
+2026-06-11 20:39:15 [http-nio-8761-exec-8] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Cancelled instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 (replication=true)
+2026-06-11 20:39:37 [http-nio-8761-exec-21] WARN  com.netflix.eureka.registry.AbstractInstanceRegistry - DS: Registry: lease doesn't exist, registering resource: PAYMENT-SERVICE - Gayatri:PAYMENT-SERVICE:8086
+2026-06-11 20:39:37 [http-nio-8761-exec-21] WARN  com.netflix.eureka.resources.InstanceResource - Not Found (Renew): PAYMENT-SERVICE - Gayatri:PAYMENT-SERVICE:8086
+2026-06-11 20:39:37 [http-nio-8761-exec-22] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 with status UP (replication=false)
+2026-06-11 20:39:37 [http-nio-8761-exec-16] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Registered instance PAYMENT-SERVICE/Gayatri:PAYMENT-SERVICE:8086 with status UP (replication=true)
+2026-06-11 20:40:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 20:41:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 20:42:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 20:43:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 20:44:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 4ms
+2026-06-11 20:45:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 4ms
+2026-06-11 20:46:13 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 1ms
+2026-06-11 20:47:14 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 15ms
+2026-06-11 20:48:14 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 20:49:07 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] INFO  com.netflix.eureka.registry.PeerAwareInstanceRegistryImpl - Current renewal threshold is : 13
+2026-06-11 20:49:14 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 13ms
+2026-06-11 20:50:14 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 20:51:14 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 6ms
+2026-06-11 20:52:14 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 20ms
+2026-06-11 20:53:14 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 20:54:14 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 14ms
+2026-06-11 20:55:14 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 10ms
+2026-06-11 20:56:14 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 0ms
+2026-06-11 20:57:14 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 12ms
+2026-06-11 20:58:14 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 9ms
+2026-06-11 20:59:14 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 6ms
+2026-06-11 21:00:14 [Eureka-EvictionTimer] INFO  com.netflix.eureka.registry.AbstractInstanceRegistry - Running the evict task with compensationTime 15ms
